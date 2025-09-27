@@ -1,0 +1,72 @@
+#flex-container {
+  border: 20px solid black;
+  padding: 50px;
+   
+
+}
+#flex-item {
+  box-shadow: 5px 10px 8px #888888;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  display: flex;
+  flex-flow: row wrap;
+    gap: 50px;
+  
+}
+
+.flex-item {
+  background-color: rgb(128, 0, 38);
+  color: white;
+  text-align: center;
+  
+  
+}
+
+.flex-item img {
+border-radius: 20px;
+  max-width: 300px;
+  max-height: 300px;
+}
+h1,h2,h3,h4 {
+  display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 22pt;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    align-items: center;
+    padding-top: 40px;  
+}
+body {
+  background-color: rgb(246, 250, 194);
+}
+p{
+  display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    font-size: 22pt;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+    align-items: center;
+    padding-top: 40px; 
+    
+}
+
+/* Highlight for favorite dishes */
+.dish.is-favorite {
+    border: 2px solid #ffcc00; /* Example: A gold border */
+    background-color: #a5971c; /* Example: A light yellow background */
+    box-shadow: 0 0 10px rgba(255, 204, 0, 0.5); /* Optional: A subtle glow */
+    transform: scale(1.02); /* Optional: Slightly enlarge on hover/favorite */
+    transition: all 0.2s ease-in-out; /* Optional: Smooth transition for styling changes */
+}
+/* Optional: You might want to adjust the existing .dish padding/margin 
+   if the border makes it look too cramped or changes layout too much */
+.dish {
+    /* ... existing .dish styles ... */
+    padding: 15px; /* Ensure enough padding so border doesn't cut content */
+    margin: 10px; /* Space between dishes */
+}
